@@ -1,0 +1,3 @@
+rampart==0.1.0
+# pyrit 0.13.0 importa aiohttp pero no lo declara como dependencia.
+aiohttp==3.14.5

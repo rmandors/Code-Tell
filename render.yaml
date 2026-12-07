@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: code-and-tell-demo
+    runtime: node
+    plan: free
+    rootDir: victim-app
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "22.14.0"
+      - key: SECURITY_MODE
+        value: vulnerable
+      - key: DEMO_CONTROLS
+        value: "true"
+      - key: MODEL_NAME
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_API_KEY
+        sync: false
