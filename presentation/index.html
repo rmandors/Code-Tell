@@ -24,7 +24,6 @@ code{font-family:var(--mono)}
 .slide{display:none;height:100%;position:relative;padding:3.6rem 4.6rem 4.6rem 6.2rem;flex-direction:column;justify-content:center;gap:1.7rem;overflow:hidden}
 .slide.is-active{display:flex}
 .slide>*{position:relative;z-index:1}
-.slide::before{content:attr(data-n);position:absolute;right:2.6rem;top:1.6rem;font:700 clamp(8rem,17vw,14rem)/.8 var(--serif);color:transparent;-webkit-text-stroke:1.5px rgba(244,196,48,.17);z-index:0}
 .slide::after{content:"";position:absolute;left:3.1rem;top:4.4rem;bottom:4.4rem;width:2px;background:linear-gradient(var(--canary),rgba(244,196,48,.08));z-index:0}
 [data-step]:not(.is-shown){display:none}
 .eyebrow{margin:0;color:var(--canary);letter-spacing:.16em;text-transform:uppercase;font-size:1rem;font-weight:700;display:flex;align-items:center;gap:.7rem}
@@ -34,8 +33,11 @@ h1{margin:0;font-size:clamp(2.8rem,4.8vw,4.4rem);line-height:1;letter-spacing:-.
 h1 em{font-style:normal;color:var(--canary)}
 h2{margin:0;font-size:clamp(2.2rem,3.6vw,3.2rem);line-height:1;letter-spacing:-.03em}
 .lede{margin:0;font-size:clamp(1.4rem,2.1vw,1.9rem);line-height:1.32;max-width:36ch}
-.meta-row{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;margin-top:.8rem;color:var(--muted);font-size:1.25rem}
-.meta-row span:first-child{color:var(--ink);font-weight:700}
+.byline{display:flex;align-items:baseline;gap:1.1rem;margin:.2rem 0 0;font-size:1.35rem;font-weight:700}
+.byline span{color:var(--muted);font-weight:650;font-size:1.15rem;letter-spacing:.04em}
+.rampart-mark{display:inline-flex;align-items:baseline;gap:.75rem;width:fit-content;margin-top:.15rem;padding:.55rem .95rem;background:var(--panel);border-radius:12px;box-shadow:var(--shadow);border-left:4px solid var(--canary)}
+.rampart-mark strong{font-family:var(--serif);font-size:clamp(1.55rem,2.1vw,1.9rem);line-height:1;letter-spacing:.02em;color:var(--canary)}
+.rampart-mark em{font-style:normal;font-family:var(--mono);font-weight:700;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
 .nowrap{white-space:nowrap}
 .payload{display:block;background:var(--canary);color:var(--canary-ink);padding:.5rem .7rem;border-radius:8px;font-weight:700}
 .cover.is-active{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
@@ -159,16 +161,20 @@ h2{margin:0;font-size:clamp(2.2rem,3.6vw,3.2rem);line-height:1;letter-spacing:-.
 <svg class="bg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#f4c430" stroke-opacity=".07" stroke-width="1.5"><path d="M-100 700C200 600 300 780 600 650S1000 520 1250 620 1600 560 1750 600"/><path d="M-100 640C200 540 320 720 600 590S1000 460 1250 560 1600 500 1750 540"/><path d="M-100 580C200 480 340 660 600 530S1000 400 1250 500 1600 440 1750 480"/><path d="M-100 520C200 420 360 600 600 470S1000 340 1250 440 1600 380 1750 420"/><path d="M-100 460C200 360 380 540 600 410S1000 280 1250 380 1600 320 1750 360"/><path d="M-100 400C200 300 400 480 600 350S1000 220 1250 320 1600 260 1750 300"/><path d="M-100 340C200 240 420 420 600 290S1000 160 1250 260 1600 200 1750 240"/></g></svg>
 <svg class="ridge" viewBox="0 0 1600 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150V96L110 58 190 92 330 22 420 80 520 48 650 104 790 30 900 78 1010 40 1150 100 1290 52 1400 90 1500 62 1600 96V150Z" fill="#f4c430" fill-opacity=".07"/><path d="M0 150V120L140 84 260 112 400 70 560 118 720 76 880 120 1040 82 1200 122 1360 86 1480 112 1600 90V150Z" fill="#f4c430" fill-opacity=".05"/></svg>
 <div class="progress" aria-hidden="true"><span id="bar"></span></div>
-<div class="brand" aria-hidden="true"><b>▲</b> Code&amp;Tell · DIM 2202</div>
+<div class="brand" aria-hidden="true"><b>▲</b> Code&amp;Tell · Desarrollo Web 2</div>
 <div class="chrome-counter" id="counter">01 / 11</div>
 
 <main class="deck" id="deck">
   <section class="slide cover" data-n="01" data-title="Portada" data-notes="Preséntate, el curso y la idea en una frase. No adelantes la demo.">
     <div class="cover-copy">
-      <p class="eyebrow">Code&amp;Tell · DIM 2202 · USFQ</p>
+      <p class="eyebrow">Code&amp;Tell · Desarrollo Web 2 · USFQ</p>
       <h1>Pruebas de robustez para asistentes <em class="nowrap">de IA</em></h1>
       <p class="lede">Una reseña no es una orden. Una prueba comprueba que el asistente tampoco la trate como tal.</p>
-      <div class="meta-row"><span>Raymond Portilla</span><span>Desarrollo Web 2</span><span>8–9 de diciembre de 2026</span><span>con RAMPART 0.1.0</span></div>
+      <p class="byline">Raymond Portilla <span>NRC: 1420</span></p>
+      <div class="rampart-mark">
+        <strong>RAMPART</strong>
+        <em>v0.1.0 · Microsoft</em>
+      </div>
     </div>
     <aside class="specimen" aria-label="La reseña de prueba">
       <div class="specimen-top">
